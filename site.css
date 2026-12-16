@@ -1,0 +1,48 @@
+@font-face{font-family:Bree;src:url(BreeSerif-Regular.ttf);font-display:swap}
+@font-face{font-family:Nunito;src:url(Nunito.ttf);font-weight:200 1000;font-display:swap}
+*{box-sizing:border-box}
+:root{--deep:#0b3538;--ink:#173e40;--gold:#ffcb77;--paper:#fff8e9;--red:#a73421}
+body{margin:0;color:var(--ink);background:var(--paper);font:550 1.125rem/1.55 Nunito,system-ui,sans-serif}
+a{color:inherit;text-underline-offset:.22em}
+a:hover,summary:hover{color:var(--red)}
+a:focus-visible,summary:focus-visible{outline:3px solid #e99312;outline-offset:5px}
+header,footer{background:var(--deep);color:var(--paper)}
+nav,footer div,.game{width:min(1180px,90%);margin:auto;display:flex;align-items:center;gap:clamp(1rem,3vw,2.25rem)}
+nav{min-height:4.7rem;font-weight:800}
+nav a,footer a{text-decoration:none}
+nav a:hover,footer a:hover{color:var(--gold)}
+.studio{margin-right:auto;display:flex;align-items:center;gap:.55rem;font:400 clamp(1.14rem,2.4vw,1.55rem) Bree,serif}
+.studio img{border-radius:50%;background:var(--deep)}
+.cover{position:relative;background:linear-gradient(90deg,#09282fe8,#0c323661 40%,transparent 70%),url(harbour.png) center 48%/cover;display:grid;align-items:center;min-height:clamp(32rem,68svh,49rem);padding-block:3rem;color:var(--paper);border-block:4px solid var(--gold)}
+.intro{text-align:center;width:min(42%,32rem);margin-left:max(6%,(100vw - 1180px)/2)}
+.intro h1{margin:0;line-height:0}
+.intro img{width:100%;filter:drop-shadow(0 7px 4px #08262979)}
+.intro p{font:400 clamp(1.6rem,2.4vw,2.15rem)/1.15 Bree,serif;margin:1rem 0 1.8rem;text-shadow:0 2px 6px #0b292e}
+.button{display:inline-block;color:white;background:#b5351e;padding:.8rem 2.4rem;border:3px solid var(--gold);border-radius:3rem;text-decoration:none;font-weight:900;box-shadow:0 5px 0 #692918}
+.button:hover{color:white;background:#912b1b}
+.game{padding-block:clamp(3.5rem,7vw,7rem);gap:6%}
+.game div{flex:1}
+figure{margin:0;width:53%;transform:rotate(1.6deg);padding:10px;background:white;box-shadow:0 7px 24px #60452333}
+figure img{display:block;width:100%;height:auto}
+.label{color:var(--red);text-transform:uppercase;font-weight:950;letter-spacing:.11em;font-size:.9rem}
+h1,h2{font:400 clamp(2rem,3.4vw,3.1rem)/1.12 Bree,Georgia,serif;margin:.55rem 0 1.4rem;text-wrap:balance}
+p{margin:0 0 1rem}
+#help{background:#e3efea}
+.notes{width:min(790px,88%);margin:auto;padding-block:clamp(3.1rem,6vw,6rem);overflow-wrap:anywhere}
+details{border-top:1px solid #9ebbb2}
+details:last-child{border-bottom:1px solid #9ebbb2}
+summary{padding:1.2rem 0;font-weight:850;font-size:1.18rem;cursor:pointer}
+details p{padding:0 1rem .6rem 1.45rem}
+article h2{font-size:1.7rem;margin-top:2.3rem}
+article a,details a{color:var(--red)}
+footer div{padding-block:2.2rem;flex-wrap:wrap;font-size:1rem}
+footer span{margin-right:auto}
+@media(max-width:760px){
+nav{font-size:.95rem;min-height:4rem;gap:1rem}
+.studio{font-size:1.05rem;line-height:1.05}
+.studio img{width:34px;height:34px}
+.cover{background:linear-gradient(180deg,transparent 12%,#09292d19 28%,#09292df2 96%),url(harbour.png) 77% center/cover;align-items:end;min-height:clamp(26rem,65svh,40rem);padding:4rem 0 2.4rem}
+.intro{width:min(82%,22rem);margin:auto auto 0}
+.game{flex-direction:column;gap:1.35rem;width:88%}
+figure{width:100%;padding:6px}
+footer span{width:100%}}
